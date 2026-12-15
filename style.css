@@ -135,3 +135,12 @@ body {
   color: #bb6488;
   margin-bottom: 8px;
 }
+.btn-config {
+  display: inline-block;
+  padding: 10px 24px;
+  border: 5px dotted #bb6488;
+  color: #bb6488;
+  background-color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+}
