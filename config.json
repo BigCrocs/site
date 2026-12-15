@@ -10,7 +10,7 @@
   ],
   "deploy": {
     "group": "ИР11-26-11",
-    "path": "ir11-26-11/agamirzova",
+    "path": "IR11-26-11/agamirzova",
     "host": "45.147.178.218"
   },
   "generatedAt": "2026-12-15T00:29:46.848Z"
